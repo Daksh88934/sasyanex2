@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sasyanex - Claude Artifact Clone</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <button id="menuBtn" class="menu-btn">☰ Menu</button>
+    <div class="logo">Sasyanex</div>
+    <div class="nav-right">
+      <button id="loginBtn" class="nav-btn">Login</button>
+      <button class="nav-btn">Guide</button>
+      <button class="nav-btn">Contact</button>
+      <select class="nav-btn" aria-label="language">
+        <option>EN</option><option>HI</option>
+      </select>
+    </div>
+  </header>
+
+  <main>
+    <section class="embed-wrap">
+      <h2>Embedded Artifact (Claude)</h2>
+      <!-- Replace src with your actual embed URL -->
+      <iframe id="artifactFrame" src="https://claude.site/public/artifacts/fa31244d-f69d-49d5-a6fb-1193309feec0/embed" title="Claude Artifact" width="100%" height="560" frameborder="0" allowfullscreen></iframe>
+    </section>
+
+    <section class="info-grid">
+      <div class="card">News Ticker (Div 2)</div>
+      <div class="card gallery-card">
+        <h3>Gallery</h3>
+        <div class="gallery-images">
+          <img src="https://via.placeholder.com/120x80?text=Image+1" alt="Demo Image 1" />
+          <img src="https://via.placeholder.com/120x80?text=Image+2" alt="Demo Image 2" />
+          <img src="https://via.placeholder.com/120x80?text=Image+3" alt="Demo Image 3" />
+        </div>
+      </div>
+      <div class="card">Helper & Weather (Div 4)</div>
+      <div class="card">Policies (Div 5)</div>
+      <div class="card">Features (Div 6)</div>
+    </section>
+  </main>
+
+  <!-- Floating chat widget (skeleton) -->
+  <div id="chatWidget" class="chat-widget closed" role="dialog" aria-hidden="true">
+    <div class="chat-header">
+      <span>FarmBot</span>
+      <button id="closeChat">✕</button>
+    </div>
+    <div class="chat-body" id="chatBody">
+      <div class="message bot">Hi! Ask me about crops, pests, weather...</div>
+    </div>
+    <div class="chat-controls">
+      <input id="chatInput" placeholder="Type your question..." />
+      <button id="sendBtn">Send</button>
+      <button id="micBtn" title="Voice input">🎤</button>
+      <button id="camBtn" title="Camera input">📷</button>
+    </div>
+  </div>
+
+  <button id="openChat" class="open-chat-btn" aria-label="Open chat">Chat</button>
+
+  <!-- Login / register modal (skeleton) -->
+  <div id="authModal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button id="closeAuth" class="close-modal">✕</button>
+      <div class="auth-grid">
+        <form id="farmerForm" class="auth-form">
+          <h3>Register as Farmer</h3>
+          <input name="name" placeholder="Name" required />
+          <input name="phone" placeholder="Phone" required />
+          <input name="location" placeholder="Location" required />
+          <button type="submit">Register</button>
+        </form>
+        <form id="helperForm" class="auth-form">
+          <h3>Register as Helper</h3>
+          <select name="role">
+            <option value="labour">Labour</option>
+            <option value="shopkeeper">Shopkeeper</option>
+            <option value="supplier">Supplier</option>
+            <option value="other">Other</option>
+          </select>
+          <input name="name" placeholder="Name" required />
+          <input name="phone" placeholder="Phone" required />
+          <button type="submit">Register</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
